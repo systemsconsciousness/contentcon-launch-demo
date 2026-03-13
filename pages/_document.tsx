@@ -11,9 +11,10 @@ class MyDocument extends Document {
     return (
       <Html lang='en'>
         <Head>
-          <link rel='preconnect' href='https://fonts.gstatic.com' />
+          <link rel='preconnect' href='https://fonts.googleapis.com' />
+          <link rel='preconnect' href='https://fonts.gstatic.com' crossOrigin='anonymous' />
           <link
-            href='https://fonts.googleapis.com/css?family=Inter&amp;display=swap'
+            href='https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@400;500;600;700;800&display=swap'
             rel='stylesheet'
           />
           <link
@@ -38,7 +39,7 @@ class MyDocument extends Document {
           <link rel='manifest' href='/manifest.json' />
           <link href='/favicon.ico' rel='icon' type='image/ico' sizes='16x16' />
           <link rel='apple-touch-icon' href='/path/to/apple-touch-icon.png' />
-          <meta name='theme-color' content='#317EFB' />
+          <meta name='theme-color' content='#4F46E5' />
         </Head>
         <body>
           <Main />

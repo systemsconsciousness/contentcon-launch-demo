@@ -4,6 +4,7 @@ import Router from 'next/router';
 import NProgress from 'nprogress';
 import Layout from '../components/layout';
 import { getHeaderRes, getFooterRes, getAllEntries } from '../helper';
+import '../styles/globals.css';
 import 'nprogress/nprogress.css';
 import '../styles/third-party.css';
 import '../styles/style.css';
@@ -53,7 +54,7 @@ function MyApp(props: Props) {
           name='viewport'
           content='width=device-width,initial-scale=1,minimum-scale=1'
         />
-        <meta name='theme-color' content='#317EFB' />
+        <meta name='theme-color' content='#4F46E5' />
         <title>Contentstack-Nextjs-Starter-App</title>
         {page?.seo && page.seo.enable_search_indexing && metaData(page.seo)}
       </Head>
