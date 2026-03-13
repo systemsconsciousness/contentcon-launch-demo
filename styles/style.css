@@ -442,10 +442,12 @@ footer a:hover {
 
 .blog-content {
   width: 60%;
+  min-width: 0;
   padding: var(--space-lg);
   display: flex;
   flex-direction: column;
   justify-content: center;
+  box-sizing: border-box;
 }
 
 .blog-column-left .blog-content a {
@@ -500,6 +502,16 @@ footer a:hover {
   flex-wrap: wrap;
   gap: var(--space-2xl);
   min-height: 420px;
+  box-sizing: border-box;
+}
+
+.hero-banner > img {
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  flex: 1 1 320px;
+  min-width: 0;
+  object-fit: contain;
 }
 
 .hero-content, .home-content {
@@ -507,6 +519,8 @@ footer a:hover {
   margin-top: 0;
   width: 100%;
   max-width: 520px;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
 .home-content p {
@@ -520,10 +534,21 @@ footer a:hover {
   justify-content: space-between;
   align-items: center;
   text-align: left;
-  margin: 0;
-  padding: var(--space-4xl) 0;
+  margin: 0 auto;
+  padding: var(--space-4xl) var(--space-2xl);
   flex-wrap: wrap;
   gap: var(--space-2xl);
+  max-width: var(--max-width);
+  box-sizing: border-box;
+}
+
+.home-advisor-section > img {
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  flex: 1 1 400px;
+  min-width: 0;
+  object-fit: contain;
 }
 
 .home-advisor-section:nth-child(even) {
@@ -545,6 +570,8 @@ footer a:hover {
   margin: 0 auto;
   padding: var(--space-4xl) var(--space-2xl);
   border-radius: var(--radius-lg);
+  max-width: var(--max-width);
+  box-sizing: border-box;
 }
 
 .member-head {
@@ -648,6 +675,9 @@ footer a:hover {
   gap: var(--space-xl);
   background: var(--color-bg-subtle);
   padding: var(--space-4xl) var(--space-2xl);
+  max-width: var(--max-width);
+  margin: 0 auto;
+  box-sizing: border-box;
 }
 
 .cards {
@@ -812,12 +842,18 @@ footer a:hover {
 /* contact page */
 .contact-page-content {
   width: 50%;
+  min-width: 0;
+  max-width: 100%;
   padding-top: var(--space-2xl);
   padding-right: var(--space-3xl);
+  box-sizing: border-box;
 }
 
 .contact-page-form {
   width: 50%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .contact-page-content>h2 {
@@ -861,9 +897,19 @@ footer a:hover {
   border-radius: var(--radius-md);
 }
 
+.maps-details {
+  width: 50%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
 .contact-maps-content {
   margin-top: var(--space-3xl);
   width: 50%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 /* blog list */
@@ -907,12 +953,9 @@ footer a:hover {
 .contact-page-section, .contact-maps-section {
   display: flex;
   justify-content: center;
-  flex-wrap: nowrap;
-  padding: 45px 0;
-}
-
-.maps-details {
-  width: 50%;
+  flex-wrap: wrap;
+  padding: var(--space-3xl) 0;
+  gap: var(--space-2xl);
 }
 
 .maps-details img {
@@ -1146,13 +1189,15 @@ footer a:hover {
   }
 
   .home-advisor-section {
-    background: #fff;
+    background: var(--color-bg);
     display: flex;
-    justify-content: space-evenly;
+    justify-content: flex-start;
+    align-items: center;
     text-align: left;
-    padding: 28px;
+    padding: var(--space-xl) var(--space-lg);
     margin: 0;
     flex-wrap: wrap-reverse;
+    gap: var(--space-lg);
   }
 
   .blog-page-content {
@@ -1195,12 +1240,14 @@ footer a:hover {
   .home-content {
     text-align: left;
     margin-top: 9px;
-    width: 475px;
+    width: 100%;
+    max-width: 100%;
   }
 
   .home-advisor-section>img {
     max-width: 100%;
-    margin-top: 40px;
+    margin-top: 24px;
+    flex: 1 1 100%;
   }
 
   .featured-blog {
@@ -1248,11 +1295,12 @@ footer a:hover {
   .cards {
     background: var(--color-surface);
     border: 1px solid var(--color-border);
-    border-radius: 5px;
-    padding: 22px;
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
     display: flex;
-    margin: 16px 17px 15px 17px;
+    margin: 0;
     max-width: 100%;
+    width: 100%;
   }
 
   .mission-icon {
@@ -1404,26 +1452,35 @@ footer a:hover {
   }
 
   .home-content {
-    width: 50%;
+    width: 100%;
+    max-width: 50%;
+    min-width: 0;
     margin-top: 12px;
   }
 
   .hero-banner>img {
-    width: 50%;
-    margin: 27px 0px 0px 0px;
+    flex: 1 1 45%;
+    min-width: 0;
+    margin: 27px 0 0 0;
   }
 
   .home-advisor-section {
-    background: #fff;
+    background: var(--color-bg);
     display: flex;
-    justify-content: space-evenly;
-    text-align: center;
-    margin: 80px 63px 63px 63px;
-    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    margin: 0 auto;
+    padding: var(--space-3xl) var(--space-2xl);
+    flex-wrap: wrap;
+    gap: var(--space-2xl);
+    max-width: var(--max-width);
   }
 
   .home-advisor-section>img {
-    width: 50%;
+    max-width: 100%;
+    flex: 1 1 45%;
+    min-width: 0;
   }
 
   .member-section {
@@ -1468,18 +1525,20 @@ footer a:hover {
   .demo-section {
     display: flex;
     justify-content: center;
-    background: #f7f7f7;
-    padding: 60px 0px;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
+    gap: var(--space-xl);
+    background: var(--color-bg-subtle);
+    padding: var(--space-3xl) var(--space-2xl);
   }
 
   .cards {
-    width: 334px;
+    width: 100%;
+    max-width: 334px;
     background: var(--color-surface);
     border: 1px solid var(--color-border);
-    border-radius: 5px;
-    padding: 15px;
-    margin-left: 24px;
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    margin: 0;
     display: flex;
     flex-direction: column;
   }
